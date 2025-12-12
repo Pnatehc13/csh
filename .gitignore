@@ -1,0 +1,11 @@
+# Ignore executables
+myshell
+a.out
+*.exe
+
+# Ignore object files
+*.o
+
+# Ignore editor temp files
+*.swp
+*~
